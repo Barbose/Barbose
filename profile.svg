@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+<title id="title">Yıldıray Özer — Engineering Intelligence. Designing the Future.</title><desc id="desc">Software engineering, AI development, intelligent automation, architecture, computer vision, product design, AGI and ASI research interests, research and development, technology stack and current focus.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#26343f" stroke-width=".8" opacity=".65"/></pattern><radialGradient id="hero"><stop stop-color="#142a30"/><stop offset="1" stop-color="#0c1219"/></radialGradient><linearGradient id="fade"><stop stop-color="#0e131a" stop-opacity=".05"/><stop offset="1" stop-color="#0e131a" stop-opacity=".7"/></linearGradient><clipPath id="clip"><rect x="18" y="18" width="764" height="218" rx="10"/></clipPath></defs>
+<rect width="800" height="1000" rx="14" fill="#0d1117"/><g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif"><g clip-path="url(#clip)"><rect x="18" y="18" width="764" height="218" fill="url(#hero)"/><rect x="18" y="18" width="764" height="218" fill="url(#grid)"/><rect x="18" y="18" width="764" height="218" fill="url(#fade)"/>
+<circle cx="650" cy="124" r="39" fill="none" stroke="#538b84" stroke-width=".8" opacity=".34"/>
+<circle cx="650" cy="124" r="66" fill="none" stroke="#538b84" stroke-width=".8" opacity=".34"/>
+<circle cx="650" cy="124" r="94" fill="none" stroke="#538b84" stroke-width=".8" opacity=".34"/>
+<path d="M744.00 124.00L630.31 157.67" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="744.00" cy="124.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M743.20 136.27L626.09 154.81" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="743.20" cy="136.27" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M740.80 148.33L622.27 151.42" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="740.80" cy="148.33" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M736.84 159.97L618.93 147.57" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="736.84" cy="159.97" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M731.41 171.00L616.12 143.31" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="731.41" cy="171.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M724.58 181.22L613.89 138.72" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="724.58" cy="181.22" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M716.47 190.47L612.27 133.88" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="716.47" cy="190.47" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M707.22 198.58L611.31 128.87" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="707.22" cy="198.58" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M697.00 205.41L611.00 123.78" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="697.00" cy="205.41" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M685.97 210.84L611.36 118.69" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="685.97" cy="210.84" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M674.33 214.80L612.39 113.70" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="674.33" cy="214.80" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M662.27 217.20L614.05 108.87" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="662.27" cy="217.20" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M650.00 218.00L616.33 104.31" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="650.00" cy="218.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M637.73 217.20L619.19 100.09" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="637.73" cy="217.20" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M625.67 214.80L622.58 96.27" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="625.67" cy="214.80" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M614.03 210.84L626.43 92.93" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="614.03" cy="210.84" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M603.00 205.41L630.69 90.12" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="603.00" cy="205.41" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M592.78 198.58L635.28 87.89" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="592.78" cy="198.58" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M583.53 190.47L640.12 86.27" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="583.53" cy="190.47" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M575.42 181.22L645.13 85.31" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="575.42" cy="181.22" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M568.59 171.00L650.22 85.00" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="568.59" cy="171.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M563.16 159.97L655.31 85.36" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="563.16" cy="159.97" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M559.20 148.33L660.30 86.39" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="559.20" cy="148.33" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M556.80 136.27L665.13 88.05" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="556.80" cy="136.27" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M556.00 124.00L669.69 90.33" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="556.00" cy="124.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M556.80 111.73L673.91 93.19" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="556.80" cy="111.73" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M559.20 99.67L677.73 96.58" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="559.20" cy="99.67" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M563.16 88.03L681.07 100.43" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="563.16" cy="88.03" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M568.59 77.00L683.88 104.69" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="568.59" cy="77.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M575.42 66.78L686.11 109.28" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="575.42" cy="66.78" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M583.53 57.53L687.73 114.12" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="583.53" cy="57.53" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M592.78 49.42L688.69 119.13" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="592.78" cy="49.42" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M603.00 42.59L689.00 124.22" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="603.00" cy="42.59" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M614.03 37.16L688.64 129.31" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="614.03" cy="37.16" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M625.67 33.20L687.61 134.30" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="625.67" cy="33.20" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M637.73 30.80L685.95 139.13" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="637.73" cy="30.80" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M650.00 30.00L683.67 143.69" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="650.00" cy="30.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M662.27 30.80L680.81 147.91" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="662.27" cy="30.80" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M674.33 33.20L677.42 151.73" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="674.33" cy="33.20" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M685.97 37.16L673.57 155.07" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="685.97" cy="37.16" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M697.00 42.59L669.31 157.88" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="697.00" cy="42.59" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M707.22 49.42L664.72 160.11" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="707.22" cy="49.42" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M716.47 57.53L659.88 161.73" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="716.47" cy="57.53" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M724.58 66.78L654.87 162.69" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="724.58" cy="66.78" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M731.41 77.00L649.78 163.00" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="731.41" cy="77.00" r="1.8" fill="#8ce4cd" opacity="0.85"/>
+<path d="M736.84 88.03L644.69 162.64" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="736.84" cy="88.03" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M740.80 99.67L639.70 161.61" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="740.80" cy="99.67" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+<path d="M743.20 111.73L634.87 159.95" stroke="#78d9c1" stroke-width=".65" opacity=".20"/><circle cx="743.20" cy="111.73" r="0.85" fill="#8ce4cd" opacity="0.4"/>
+</g>
+<text x="40" y="52" font-size="11" fill="#8ce4cd" font-weight="600" letter-spacing="2.1" font-family="monospace">BEYOND CONVENTIONAL ENGINEERING</text>
+<text x="37" y="107" font-size="46" fill="#f1f5f9" font-weight="750" letter-spacing="-1.8">YILDIRAY ÖZER</text>
+<text x="40" y="135" font-size="13" fill="#a9bac8" font-weight="500" letter-spacing="1.1">ENGINEER  ·  DESIGNER  ·  AI DEVELOPER</text>
+<path d="M40 154H505" stroke="#2b353f" />
+<text x="40" y="180" font-size="16" fill="#e6edf3" font-weight="500" >Building intelligent systems.</text>
+<text x="40" y="203" font-size="16" fill="#e6edf3" font-weight="400" >Exploring the future of machine intelligence.</text>
+<text x="755" y="219" font-size="10" fill="#8ce4cd" font-weight="500" text-anchor="end" font-family="monospace">HUMAN × MACHINE</text>
+<text x="18" y="270" font-size="12" fill="#aab5c0" font-weight="500" letter-spacing="1.2">02 / CORE DOMAINS</text>
+<text x="782" y="270" font-size="11" fill="#697b88" font-weight="400" text-anchor="end" font-family="monospace">01—08</text>
+<rect x="18" y="284" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(32 296) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 0 0-4 4 4 4 0 0 0-3 7 4 4 0 0 0 4 6h3V3Zm0 0a4 4 0 0 1 4 4 4 4 0 0 1 3 7 4 4 0 0 1-4 6h-3M8 7l4 3m4-3-4 3M8 17l4-3 4 3"/></g>
+<text x="32" y="331" font-size="16" fill="#edf2f7" font-weight="550" >Artificial Intelligence</text>
+<text x="32" y="349" font-size="13" fill="#9eabb7" font-weight="400" >AI Development &amp; Intelligent Systems</text>
+<rect x="406" y="284" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(420 296) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="7" height="7" rx="2"/><rect x="15" y="15" width="7" height="7" rx="2"/><path d="M5.5 9v6a3 3 0 0 0 3 3H15M9 5.5h6a3 3 0 0 1 3 3V15"/></g>
+<text x="420" y="331" font-size="16" fill="#edf2f7" font-weight="550" >Intelligent Automation</text>
+<text x="420" y="349" font-size="13" fill="#9eabb7" font-weight="400" >Autonomous Workflows &amp; AI Agents</text>
+<rect x="18" y="371" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(32 383) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></g>
+<text x="32" y="418" font-size="16" fill="#edf2f7" font-weight="550" >Software Engineering</text>
+<text x="32" y="436" font-size="13" fill="#9eabb7" font-weight="400" >Enterprise Software &amp; Architecture</text>
+<rect x="406" y="371" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(420 383) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></g>
+<text x="420" y="418" font-size="16" fill="#edf2f7" font-weight="550" >System Architecture</text>
+<text x="420" y="436" font-size="13" fill="#9eabb7" font-weight="400" >Scalable &amp; Distributed Systems</text>
+<rect x="18" y="458" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(32 470) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8V2h6m10 0h6v6M1 16v6h6m10 0h6v-6M4 12s3-5 8-5 8 5 8 5-3 5-8 5-8-5-8-5Z"/><circle cx="12" cy="12" r="2"/></g>
+<text x="32" y="505" font-size="16" fill="#edf2f7" font-weight="550" >Computer Vision</text>
+<text x="32" y="523" font-size="13" fill="#9eabb7" font-weight="400" >Machine Perception &amp; Analytics</text>
+<rect x="406" y="458" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(420 470) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 11 6-11 6L1 8 12 2Zm-11 10 11 6 11-6M1 16l11 6 11-6"/></g>
+<text x="420" y="505" font-size="16" fill="#edf2f7" font-weight="550" >Digital Product Design</text>
+<text x="420" y="523" font-size="13" fill="#9eabb7" font-weight="400" >UI/UX &amp; Human–Computer Interaction</text>
+<rect x="18" y="545" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(32 557) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="5" ry="11" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="5" ry="11" transform="rotate(-45 12 12)"/><circle cx="12" cy="12" r="1.5" fill="#8ce4cd"/></g>
+<text x="32" y="592" font-size="16" fill="#edf2f7" font-weight="550" >Superintelligence Research</text>
+<text x="32" y="610" font-size="13" fill="#9eabb7" font-weight="400" >AGI · ASI · Emerging Intelligence</text>
+<rect x="406" y="545" width="376" height="77" rx="8" fill="#10161d" stroke="#2e3942"/><g transform="translate(420 557) scale(.8)" fill="none" stroke="#8ce4cd" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6m-5 0v8L3 20q-1 2 2 2h14q3 0 2-2l-7-10V2M7 16h10"/></g>
+<text x="420" y="592" font-size="16" fill="#edf2f7" font-weight="550" >Research &amp; Development</text>
+<text x="420" y="610" font-size="13" fill="#9eabb7" font-weight="400" >Experimental &amp; Emerging Technologies</text>
+<path d="M18 639H782" stroke="#2b353f" />
+<text x="18" y="666" font-size="12" fill="#aab5c0" font-weight="500" letter-spacing="1.2">03 / TECHNOLOGY STACK</text>
+<text x="18" y="707" font-size="13" fill="#aab5c0" font-weight="400" >Backend</text>
+<rect x="190" y="690" width="34.2" height="25" rx="5" fill="#202a35"/>
+<text x="200" y="707" font-size="13" fill="#dce5ee" font-weight="400" >C#</text>
+<rect x="232.2" y="690" width="48.4" height="25" rx="5" fill="#202a35"/>
+<text x="242.2" y="707" font-size="13" fill="#dce5ee" font-weight="400" >.NET</text>
+<rect x="288.59999999999997" y="690" width="69.7" height="25" rx="5" fill="#202a35"/>
+<text x="298.59999999999997" y="707" font-size="13" fill="#dce5ee" font-weight="400" >Node.js</text>
+<rect x="366.29999999999995" y="690" width="91.0" height="25" rx="5" fill="#202a35"/>
+<text x="376.29999999999995" y="707" font-size="13" fill="#dce5ee" font-weight="400" >PostgreSQL</text>
+<text x="18" y="745" font-size="13" fill="#aab5c0" font-weight="400" >Frontend</text>
+<rect x="190" y="728" width="55.5" height="25" rx="5" fill="#202a35"/>
+<text x="200" y="745" font-size="13" fill="#dce5ee" font-weight="400" >React</text>
+<rect x="253.5" y="728" width="91.0" height="25" rx="5" fill="#202a35"/>
+<text x="263.5" y="745" font-size="13" fill="#dce5ee" font-weight="400" >TypeScript</text>
+<rect x="352.5" y="728" width="48.4" height="25" rx="5" fill="#202a35"/>
+<text x="362.5" y="745" font-size="13" fill="#dce5ee" font-weight="400" >Vite</text>
+<rect x="408.9" y="728" width="83.9" height="25" rx="5" fill="#202a35"/>
+<text x="418.9" y="745" font-size="13" fill="#dce5ee" font-weight="400" >shadcn/ui</text>
+<text x="18" y="783" font-size="13" fill="#aab5c0" font-weight="400" >Infrastructure</text>
+<rect x="190" y="766" width="62.6" height="25" rx="5" fill="#202a35"/>
+<text x="200" y="783" font-size="13" fill="#dce5ee" font-weight="400" >Docker</text>
+<rect x="260.6" y="766" width="55.5" height="25" rx="5" fill="#202a35"/>
+<text x="270.6" y="783" font-size="13" fill="#dce5ee" font-weight="400" >Linux</text>
+<rect x="324.1" y="766" width="41.3" height="25" rx="5" fill="#202a35"/>
+<text x="334.1" y="783" font-size="13" fill="#dce5ee" font-weight="400" >Git</text>
+<rect x="373.40000000000003" y="766" width="55.5" height="25" rx="5" fill="#202a35"/>
+<text x="383.40000000000003" y="783" font-size="13" fill="#dce5ee" font-weight="400" >Caddy</text>
+<text x="18" y="821" font-size="13" fill="#aab5c0" font-weight="400" >Mobile &amp; Research</text>
+<rect x="190" y="804" width="41.3" height="25" rx="5" fill="#202a35"/>
+<text x="200" y="821" font-size="13" fill="#dce5ee" font-weight="400" >iOS</text>
+<rect x="239.3" y="804" width="55.5" height="25" rx="5" fill="#202a35"/>
+<text x="249.3" y="821" font-size="13" fill="#dce5ee" font-weight="400" >Swift</text>
+<rect x="302.8" y="804" width="126.5" height="25" rx="5" fill="#202a35"/>
+<text x="312.8" y="821" font-size="13" fill="#dce5ee" font-weight="400" >Computer Vision</text>
+<path d="M18 852H782" stroke="#2b353f" />
+<text x="18" y="880" font-size="12" fill="#aab5c0" font-weight="500" letter-spacing="1.2">04 / CURRENT FOCUS</text>
+<text x="18" y="905" font-size="14" fill="#e6edf3" font-weight="400" >Enterprise SaaS  ·  AI-powered applications  ·  Sports analytics  ·  Software architecture</text>
+<path d="M18 927H782" stroke="#2b353f" />
+<text x="18" y="950" font-size="11" fill="#8999a7" font-weight="500" letter-spacing=".5">BASED IN ISTANBUL, TÜRKİYE</text>
+<text x="782" y="950" font-size="11" fill="#8ce4cd" font-weight="500" text-anchor="end" letter-spacing=".5">DESIGN. BUILD. INNOVATE.</text>
+<text x="400" y="978" font-size="10" fill="#7d909e" font-weight="400" text-anchor="middle" letter-spacing="1.1">ENGINEERING THE PRESENT. EXPLORING THE FUTURE.</text>
+</g></svg>
