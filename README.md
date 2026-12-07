@@ -90,15 +90,6 @@ graph TD
 - Enterprise SaaS platforms
 - Human-computer interaction
 
-## 06 — Engineering Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Barbose&bg_color=0d1117&color=8b949e&line=64d8bc&point=ffffff&area=true&hide_border=true" />
-
-</div>
-
----
 
 <div align="center">
 
