@@ -54,11 +54,6 @@ const engineer = {
 };
 ```
 
-I am an IT Director, software engineer and technology professional working at the intersection of enterprise technology, artificial intelligence, cybersecurity and digital product design.
-
-My professional background spans technology leadership, enterprise infrastructure, server and hardware management, software architecture and information security.
-
-My current focus is building secure, scalable and intelligent systems while exploring the next generation of artificial intelligence and autonomous technologies.
 
 ---
 
